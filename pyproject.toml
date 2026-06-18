@@ -1,0 +1,29 @@
+[project]
+name = "heterospec-prototype"
+version = "0.1.0"
+description = "Prototype runtime for heterogeneous speculative decoding experiments"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+intel = [
+  "openvino>=2024.6",
+]
+hf = [
+  "torch>=2.2",
+  "transformers>=4.40",
+  "accelerate>=0.29",
+]
+
+[project.scripts]
+heterospec = "heterospec.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

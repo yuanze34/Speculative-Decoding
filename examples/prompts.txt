@@ -1,0 +1,3 @@
+Write a Python function that parses a JSON object and validates required fields.
+Return a compact JSON object with name, score, and status for each user.
+Explain why speculative decoding can reduce latency in local LLM inference.
